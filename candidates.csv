@@ -1,0 +1,301 @@
+candidate_id,name,skills,experience_years
+1,Ahmed,"['Python', 'Excel', 'Data Analysis']",3
+2,Ayesha,"['Machine Learning', 'Excel', 'Python']",10
+3,Anisa,"['Python', 'Java', 'SQL']",0
+4,Ali,"['Python', 'Machine Learning', 'Excel']",8
+5,Maryam,"['Python', 'Java', 'Machine Learning']",10
+6,Anisa,"['SQL', 'Machine Learning', 'Deep Learning']",9
+7,Fatima,"['Deep Learning', 'Python', 'Machine Learning']",6
+8,Usman,"['Data Analysis', 'Machine Learning', 'Excel']",5
+9,Ahmed,"['Python', 'SQL', 'Deep Learning']",5
+10,Usman,"['Java', 'Data Analysis', 'Python']",7
+11,Anisa,"['Python', 'SQL', 'Deep Learning']",8
+12,Fatima,"['Deep Learning', 'Excel', 'Java']",5
+13,Maryam,"['Machine Learning', 'Excel', 'Python']",0
+14,Ayesha,"['Deep Learning', 'Data Analysis', 'Python']",3
+15,Ahmed,"['SQL', 'Data Analysis', 'Deep Learning']",10
+16,Usman,"['Machine Learning', 'Data Analysis', 'Excel']",3
+17,Fatima,"['Excel', 'Deep Learning', 'Python']",9
+18,Sara,"['Java', 'Excel', 'Machine Learning']",2
+19,Hassan,"['SQL', 'Data Analysis', 'Java']",3
+20,Usman,"['Deep Learning', 'Python', 'Machine Learning']",0
+21,Usman,"['SQL', 'Data Analysis', 'Python']",3
+22,Maryam,"['Excel', 'Data Analysis', 'Machine Learning']",10
+23,Hassan,"['SQL', 'Excel', 'Deep Learning']",2
+24,Fatima,"['Machine Learning', 'Deep Learning', 'Java']",8
+25,Fatima,"['Excel', 'Java', 'SQL']",9
+26,Zain,"['Data Analysis', 'Machine Learning', 'Excel']",8
+27,Hassan,"['Python', 'Deep Learning', 'Excel']",2
+28,Sara,"['Deep Learning', 'Excel', 'SQL']",9
+29,Ahmed,"['SQL', 'Deep Learning', 'Java']",7
+30,Anisa,"['Data Analysis', 'Java', 'Python']",10
+31,Ahmed,"['Excel', 'Java', 'Data Analysis']",10
+32,Usman,"['Python', 'Data Analysis', 'SQL']",2
+33,Hassan,"['Python', 'Excel', 'Data Analysis']",8
+34,Sara,"['Java', 'Python', 'Data Analysis']",10
+35,Anisa,"['Java', 'Machine Learning', 'Excel']",5
+36,Sara,"['Java', 'Deep Learning', 'Python']",9
+37,Usman,"['SQL', 'Python', 'Excel']",5
+38,Fatima,"['Machine Learning', 'Python', 'Deep Learning']",9
+39,Ahmed,"['Python', 'Excel', 'SQL']",1
+40,Anisa,"['Deep Learning', 'Machine Learning', 'Excel']",10
+41,Hassan,"['Java', 'Machine Learning', 'Data Analysis']",8
+42,Maryam,"['SQL', 'Machine Learning', 'Java']",3
+43,Fatima,"['SQL', 'Excel', 'Data Analysis']",7
+44,Anisa,"['SQL', 'Python', 'Machine Learning']",3
+45,Ahmed,"['Data Analysis', 'Python', 'Java']",8
+46,Ayesha,"['Java', 'Machine Learning', 'Python']",1
+47,Ali,"['Machine Learning', 'Python', 'Excel']",5
+48,Ahmed,"['Java', 'Machine Learning', 'Data Analysis']",10
+49,Hassan,"['Machine Learning', 'Java', 'Deep Learning']",9
+50,Maryam,"['SQL', 'Machine Learning', 'Deep Learning']",6
+51,Ayesha,"['Python', 'Deep Learning', 'SQL']",5
+52,Zain,"['SQL', 'Deep Learning', 'Python']",10
+53,Ahmed,"['Python', 'SQL', 'Data Analysis']",1
+54,Ayesha,"['Machine Learning', 'Deep Learning', 'Java']",7
+55,Sara,"['SQL', 'Machine Learning', 'Data Analysis']",7
+56,Ayesha,"['Deep Learning', 'Python', 'SQL']",8
+57,Ahmed,"['Python', 'Excel', 'Java']",0
+58,Ahmed,"['Deep Learning', 'Machine Learning', 'Excel']",6
+59,Hassan,"['SQL', 'Machine Learning', 'Deep Learning']",0
+60,Sara,"['SQL', 'Python', 'Deep Learning']",4
+61,Hassan,"['Data Analysis', 'SQL', 'Java']",10
+62,Hassan,"['Machine Learning', 'Deep Learning', 'Data Analysis']",3
+63,Ali,"['Java', 'Excel', 'Deep Learning']",0
+64,Usman,"['Python', 'Deep Learning', 'Java']",7
+65,Anisa,"['Deep Learning', 'Java', 'Machine Learning']",0
+66,Anisa,"['Python', 'Machine Learning', 'Deep Learning']",9
+67,Ahmed,"['Excel', 'Machine Learning', 'SQL']",1
+68,Maryam,"['Machine Learning', 'Java', 'Excel']",0
+69,Maryam,"['Python', 'SQL', 'Java']",9
+70,Anisa,"['Data Analysis', 'Deep Learning', 'Machine Learning']",10
+71,Usman,"['Machine Learning', 'Data Analysis', 'SQL']",2
+72,Fatima,"['SQL', 'Data Analysis', 'Python']",0
+73,Hassan,"['Java', 'Deep Learning', 'Python']",1
+74,Anisa,"['Machine Learning', 'Java', 'Data Analysis']",2
+75,Usman,"['Python', 'Machine Learning', 'Data Analysis']",4
+76,Sara,"['SQL', 'Java', 'Data Analysis']",9
+77,Anisa,"['Python', 'Excel', 'Java']",4
+78,Ahmed,"['Machine Learning', 'Data Analysis', 'Python']",1
+79,Anisa,"['Machine Learning', 'Data Analysis', 'Excel']",9
+80,Ayesha,"['Excel', 'Data Analysis', 'Machine Learning']",10
+81,Fatima,"['Java', 'SQL', 'Data Analysis']",0
+82,Ahmed,"['Excel', 'SQL', 'Data Analysis']",0
+83,Ali,"['Data Analysis', 'Machine Learning', 'Deep Learning']",2
+84,Hassan,"['Java', 'Excel', 'SQL']",8
+85,Ali,"['Python', 'Deep Learning', 'Machine Learning']",8
+86,Ali,"['Deep Learning', 'Data Analysis', 'Java']",8
+87,Sara,"['SQL', 'Machine Learning', 'Python']",4
+88,Usman,"['Deep Learning', 'Python', 'Data Analysis']",3
+89,Ayesha,"['Excel', 'Python', 'Data Analysis']",8
+90,Zain,"['Java', 'Excel', 'Machine Learning']",3
+91,Sara,"['Deep Learning', 'Machine Learning', 'SQL']",0
+92,Sara,"['Excel', 'Data Analysis', 'SQL']",10
+93,Ayesha,"['Data Analysis', 'Machine Learning', 'Python']",6
+94,Ali,"['Deep Learning', 'SQL', 'Machine Learning']",3
+95,Hassan,"['Data Analysis', 'Deep Learning', 'Machine Learning']",3
+96,Ali,"['Excel', 'Machine Learning', 'SQL']",5
+97,Fatima,"['Deep Learning', 'Python', 'Data Analysis']",5
+98,Anisa,"['SQL', 'Excel', 'Java']",5
+99,Ali,"['Python', 'Data Analysis', 'Machine Learning']",9
+100,Fatima,"['Python', 'Deep Learning', 'Java']",6
+101,Usman,"['Excel', 'Data Analysis', 'SQL']",9
+102,Anisa,"['Python', 'SQL', 'Java']",3
+103,Fatima,"['Python', 'Excel', 'SQL']",0
+104,Anisa,"['Deep Learning', 'Java', 'Machine Learning']",5
+105,Zain,"['Python', 'Excel', 'Data Analysis']",9
+106,Usman,"['Excel', 'Python', 'Data Analysis']",8
+107,Fatima,"['Excel', 'SQL', 'Data Analysis']",6
+108,Fatima,"['Java', 'Machine Learning', 'Excel']",6
+109,Zain,"['Excel', 'Deep Learning', 'Machine Learning']",9
+110,Maryam,"['Data Analysis', 'SQL', 'Java']",0
+111,Fatima,"['Data Analysis', 'Machine Learning', 'SQL']",9
+112,Maryam,"['Excel', 'Data Analysis', 'SQL']",7
+113,Hassan,"['Excel', 'Machine Learning', 'Java']",7
+114,Sara,"['Excel', 'Python', 'Data Analysis']",8
+115,Maryam,"['Data Analysis', 'Python', 'Machine Learning']",10
+116,Fatima,"['Machine Learning', 'Deep Learning', 'Excel']",0
+117,Ali,"['Machine Learning', 'SQL', 'Java']",1
+118,Hassan,"['SQL', 'Excel', 'Java']",3
+119,Zain,"['SQL', 'Deep Learning', 'Machine Learning']",2
+120,Ali,"['Deep Learning', 'Python', 'SQL']",3
+121,Sara,"['Deep Learning', 'Excel', 'Java']",7
+122,Ali,"['Java', 'Machine Learning', 'Python']",7
+123,Sara,"['Deep Learning', 'SQL', 'Java']",8
+124,Maryam,"['Data Analysis', 'SQL', 'Java']",8
+125,Zain,"['Deep Learning', 'Java', 'SQL']",2
+126,Hassan,"['SQL', 'Data Analysis', 'Machine Learning']",10
+127,Fatima,"['Deep Learning', 'Java', 'SQL']",10
+128,Ayesha,"['Data Analysis', 'SQL', 'Python']",4
+129,Ayesha,"['Data Analysis', 'Deep Learning', 'Excel']",8
+130,Ahmed,"['Machine Learning', 'Deep Learning', 'Excel']",6
+131,Sara,"['Excel', 'Machine Learning', 'Python']",6
+132,Zain,"['Data Analysis', 'Java', 'SQL']",6
+133,Ali,"['Machine Learning', 'SQL', 'Excel']",9
+134,Ali,"['Deep Learning', 'Java', 'SQL']",7
+135,Ali,"['Data Analysis', 'Deep Learning', 'SQL']",6
+136,Anisa,"['Excel', 'Deep Learning', 'Java']",9
+137,Ayesha,"['SQL', 'Machine Learning', 'Data Analysis']",6
+138,Hassan,"['Python', 'SQL', 'Data Analysis']",10
+139,Zain,"['Excel', 'Machine Learning', 'SQL']",2
+140,Maryam,"['Java', 'Python', 'SQL']",9
+141,Maryam,"['Excel', 'Python', 'Deep Learning']",10
+142,Zain,"['Machine Learning', 'SQL', 'Deep Learning']",0
+143,Fatima,"['SQL', 'Data Analysis', 'Machine Learning']",7
+144,Usman,"['Data Analysis', 'SQL', 'Deep Learning']",6
+145,Fatima,"['Deep Learning', 'Python', 'SQL']",0
+146,Anisa,"['Python', 'Data Analysis', 'Machine Learning']",10
+147,Ahmed,"['Deep Learning', 'Excel', 'Python']",0
+148,Ayesha,"['Machine Learning', 'Python', 'Java']",2
+149,Ayesha,"['Machine Learning', 'SQL', 'Python']",9
+150,Ayesha,"['SQL', 'Excel', 'Data Analysis']",5
+151,Sara,"['Java', 'Deep Learning', 'Python']",2
+152,Fatima,"['Python', 'Java', 'Deep Learning']",4
+153,Maryam,"['Excel', 'SQL', 'Deep Learning']",3
+154,Ahmed,"['Java', 'Excel', 'Machine Learning']",1
+155,Fatima,"['Deep Learning', 'Excel', 'Java']",1
+156,Maryam,"['Deep Learning', 'Python', 'Data Analysis']",8
+157,Zain,"['Excel', 'Data Analysis', 'Python']",8
+158,Usman,"['Python', 'SQL', 'Excel']",1
+159,Zain,"['Data Analysis', 'Excel', 'SQL']",2
+160,Zain,"['Machine Learning', 'Excel', 'Java']",10
+161,Fatima,"['Java', 'Deep Learning', 'SQL']",7
+162,Zain,"['Deep Learning', 'Excel', 'Java']",4
+163,Usman,"['Deep Learning', 'Machine Learning', 'Python']",4
+164,Hassan,"['Machine Learning', 'SQL', 'Java']",9
+165,Zain,"['Data Analysis', 'Python', 'SQL']",5
+166,Sara,"['SQL', 'Machine Learning', 'Data Analysis']",4
+167,Usman,"['Data Analysis', 'Java', 'Deep Learning']",8
+168,Ali,"['Java', 'Machine Learning', 'Python']",3
+169,Zain,"['SQL', 'Java', 'Machine Learning']",7
+170,Hassan,"['SQL', 'Python', 'Excel']",4
+171,Ayesha,"['SQL', 'Excel', 'Machine Learning']",4
+172,Maryam,"['Data Analysis', 'SQL', 'Java']",8
+173,Usman,"['SQL', 'Excel', 'Java']",5
+174,Usman,"['Excel', 'SQL', 'Data Analysis']",4
+175,Fatima,"['Machine Learning', 'Python', 'Deep Learning']",5
+176,Ahmed,"['Excel', 'Java', 'Machine Learning']",3
+177,Ayesha,"['Excel', 'SQL', 'Data Analysis']",9
+178,Anisa,"['Java', 'Data Analysis', 'Python']",3
+179,Fatima,"['Machine Learning', 'Data Analysis', 'Deep Learning']",4
+180,Ali,"['Excel', 'Java', 'Machine Learning']",4
+181,Ali,"['Python', 'Java', 'Data Analysis']",2
+182,Hassan,"['Python', 'Deep Learning', 'Java']",4
+183,Hassan,"['SQL', 'Deep Learning', 'Data Analysis']",2
+184,Ali,"['Data Analysis', 'SQL', 'Python']",1
+185,Zain,"['SQL', 'Python', 'Java']",10
+186,Ali,"['Machine Learning', 'Deep Learning', 'Java']",4
+187,Ahmed,"['Machine Learning', 'Python', 'Java']",6
+188,Maryam,"['Java', 'Deep Learning', 'Machine Learning']",8
+189,Zain,"['SQL', 'Deep Learning', 'Data Analysis']",9
+190,Zain,"['Data Analysis', 'Java', 'Excel']",0
+191,Maryam,"['Excel', 'Python', 'Machine Learning']",10
+192,Ayesha,"['Data Analysis', 'Excel', 'Python']",2
+193,Ayesha,"['Machine Learning', 'Java', 'Python']",2
+194,Ali,"['SQL', 'Deep Learning', 'Java']",7
+195,Fatima,"['Python', 'Machine Learning', 'Data Analysis']",4
+196,Hassan,"['Python', 'Excel', 'Machine Learning']",4
+197,Maryam,"['Excel', 'Machine Learning', 'SQL']",1
+198,Anisa,"['Machine Learning', 'Excel', 'Deep Learning']",4
+199,Sara,"['Python', 'Deep Learning', 'Machine Learning']",4
+200,Maryam,"['Excel', 'Java', 'Data Analysis']",7
+201,Ahmed,"['SQL', 'Excel', 'Data Analysis']",6
+202,Fatima,"['Java', 'Deep Learning', 'SQL']",7
+203,Ahmed,"['Java', 'Python', 'SQL']",5
+204,Maryam,"['Data Analysis', 'Python', 'Excel']",3
+205,Maryam,"['Java', 'Python', 'Data Analysis']",9
+206,Ali,"['Deep Learning', 'Machine Learning', 'SQL']",8
+207,Hassan,"['Data Analysis', 'Machine Learning', 'Java']",6
+208,Hassan,"['Python', 'SQL', 'Data Analysis']",6
+209,Usman,"['Data Analysis', 'Excel', 'Python']",2
+210,Usman,"['SQL', 'Excel', 'Deep Learning']",4
+211,Zain,"['Deep Learning', 'Java', 'Python']",7
+212,Ahmed,"['Data Analysis', 'Deep Learning', 'Excel']",1
+213,Zain,"['Deep Learning', 'Java', 'Python']",10
+214,Anisa,"['SQL', 'Deep Learning', 'Python']",3
+215,Anisa,"['Data Analysis', 'Java', 'SQL']",10
+216,Hassan,"['Deep Learning', 'Python', 'Machine Learning']",4
+217,Anisa,"['Machine Learning', 'Data Analysis', 'SQL']",7
+218,Ahmed,"['Python', 'Excel', 'Java']",3
+219,Sara,"['Data Analysis', 'Java', 'Python']",8
+220,Zain,"['Python', 'Machine Learning', 'Deep Learning']",7
+221,Ahmed,"['Excel', 'Machine Learning', 'SQL']",4
+222,Anisa,"['Excel', 'Data Analysis', 'SQL']",7
+223,Hassan,"['Machine Learning', 'SQL', 'Java']",2
+224,Zain,"['Machine Learning', 'Java', 'Excel']",2
+225,Ahmed,"['Data Analysis', 'SQL', 'Deep Learning']",8
+226,Fatima,"['Deep Learning', 'Python', 'Data Analysis']",4
+227,Maryam,"['Java', 'Excel', 'SQL']",2
+228,Hassan,"['Java', 'SQL', 'Data Analysis']",5
+229,Anisa,"['Deep Learning', 'Java', 'SQL']",7
+230,Usman,"['Deep Learning', 'Machine Learning', 'Excel']",9
+231,Zain,"['Machine Learning', 'SQL', 'Python']",5
+232,Hassan,"['Excel', 'SQL', 'Deep Learning']",10
+233,Sara,"['SQL', 'Python', 'Machine Learning']",8
+234,Maryam,"['Data Analysis', 'Python', 'SQL']",1
+235,Anisa,"['SQL', 'Python', 'Machine Learning']",6
+236,Sara,"['Python', 'SQL', 'Data Analysis']",5
+237,Maryam,"['Excel', 'SQL', 'Python']",5
+238,Anisa,"['SQL', 'Data Analysis', 'Deep Learning']",8
+239,Ali,"['Java', 'Python', 'Machine Learning']",10
+240,Fatima,"['Machine Learning', 'Excel', 'Python']",6
+241,Ahmed,"['Deep Learning', 'Excel', 'Python']",7
+242,Sara,"['Excel', 'Data Analysis', 'Python']",0
+243,Usman,"['Deep Learning', 'Python', 'Data Analysis']",5
+244,Usman,"['SQL', 'Machine Learning', 'Excel']",8
+245,Zain,"['Java', 'Excel', 'Machine Learning']",2
+246,Sara,"['Python', 'Java', 'SQL']",9
+247,Ayesha,"['SQL', 'Java', 'Machine Learning']",3
+248,Hassan,"['Excel', 'Data Analysis', 'SQL']",4
+249,Ali,"['Deep Learning', 'SQL', 'Data Analysis']",10
+250,Anisa,"['Machine Learning', 'Python', 'SQL']",5
+251,Maryam,"['Data Analysis', 'Excel', 'SQL']",4
+252,Hassan,"['Deep Learning', 'Data Analysis', 'Machine Learning']",6
+253,Hassan,"['Python', 'Machine Learning', 'SQL']",9
+254,Usman,"['Java', 'Data Analysis', 'Excel']",0
+255,Zain,"['Data Analysis', 'Python', 'Java']",10
+256,Ali,"['Java', 'Excel', 'SQL']",4
+257,Ayesha,"['Java', 'Data Analysis', 'Machine Learning']",10
+258,Ayesha,"['Java', 'Data Analysis', 'Machine Learning']",10
+259,Ahmed,"['Excel', 'Deep Learning', 'Python']",4
+260,Hassan,"['Python', 'Java', 'Data Analysis']",2
+261,Ahmed,"['Data Analysis', 'Deep Learning', 'SQL']",2
+262,Ayesha,"['Machine Learning', 'Java', 'Data Analysis']",8
+263,Anisa,"['Data Analysis', 'Machine Learning', 'Deep Learning']",7
+264,Fatima,"['Excel', 'Data Analysis', 'Python']",7
+265,Ahmed,"['Machine Learning', 'Deep Learning', 'SQL']",8
+266,Usman,"['Python', 'SQL', 'Deep Learning']",4
+267,Anisa,"['Python', 'SQL', 'Data Analysis']",10
+268,Fatima,"['Java', 'SQL', 'Data Analysis']",1
+269,Ayesha,"['SQL', 'Python', 'Java']",8
+270,Usman,"['Java', 'Machine Learning', 'Python']",10
+271,Hassan,"['Excel', 'Data Analysis', 'SQL']",1
+272,Sara,"['Python', 'Deep Learning', 'Data Analysis']",7
+273,Ahmed,"['Python', 'Machine Learning', 'Java']",2
+274,Zain,"['SQL', 'Data Analysis', 'Java']",6
+275,Maryam,"['Excel', 'Deep Learning', 'Machine Learning']",6
+276,Ahmed,"['Deep Learning', 'SQL', 'Java']",6
+277,Fatima,"['Python', 'Excel', 'Data Analysis']",3
+278,Hassan,"['SQL', 'Machine Learning', 'Data Analysis']",1
+279,Usman,"['Java', 'Excel', 'Data Analysis']",0
+280,Zain,"['Data Analysis', 'Machine Learning', 'Python']",7
+281,Ahmed,"['Excel', 'Machine Learning', 'Java']",0
+282,Ali,"['Deep Learning', 'Data Analysis', 'Machine Learning']",2
+283,Maryam,"['Machine Learning', 'Python', 'Java']",3
+284,Maryam,"['Machine Learning', 'Deep Learning', 'Data Analysis']",2
+285,Maryam,"['Python', 'Data Analysis', 'Machine Learning']",2
+286,Anisa,"['Data Analysis', 'Machine Learning', 'Python']",10
+287,Ali,"['Machine Learning', 'Python', 'Data Analysis']",3
+288,Maryam,"['Data Analysis', 'Python', 'Machine Learning']",4
+289,Ali,"['Machine Learning', 'Excel', 'SQL']",8
+290,Ahmed,"['Excel', 'Python', 'SQL']",7
+291,Usman,"['Java', 'Deep Learning', 'Python']",7
+292,Anisa,"['Machine Learning', 'Java', 'Python']",10
+293,Anisa,"['Data Analysis', 'SQL', 'Python']",0
+294,Hassan,"['Deep Learning', 'SQL', 'Excel']",10
+295,Ahmed,"['SQL', 'Excel', 'Deep Learning']",1
+296,Ahmed,"['Data Analysis', 'Java', 'Machine Learning']",1
+297,Sara,"['Data Analysis', 'Java', 'Excel']",8
+298,Usman,"['SQL', 'Java', 'Excel']",4
+299,Hassan,"['Java', 'Deep Learning', 'SQL']",1
+300,Ahmed,"['Deep Learning', 'Excel', 'Java']",3
