@@ -1,0 +1,61 @@
+job_id,job_title,required_skills,minimum_experience
+1,AI Engineer,"['SQL', 'Machine Learning', 'Deep Learning']",2
+2,AI Engineer,"['SQL', 'Deep Learning', 'Python']",2
+3,AI Engineer,"['Data Analysis', 'Excel', 'Deep Learning']",2
+4,Data Analyst,"['Excel', 'SQL', 'Python']",0
+5,Python Developer,"['Python', 'SQL', 'Deep Learning']",5
+6,Data Scientist,"['Data Analysis', 'Machine Learning', 'Java']",0
+7,Software Developer,"['Java', 'Deep Learning', 'Data Analysis']",5
+8,Python Developer,"['SQL', 'Data Analysis', 'Deep Learning']",5
+9,Python Developer,"['Data Analysis', 'Java', 'Deep Learning']",2
+10,Python Developer,"['Java', 'Deep Learning', 'Machine Learning']",1
+11,Data Scientist,"['SQL', 'Machine Learning', 'Python']",2
+12,Software Developer,"['Data Analysis', 'Python', 'Deep Learning']",4
+13,Data Analyst,"['Deep Learning', 'SQL', 'Java']",4
+14,Software Developer,"['Excel', 'Deep Learning', 'Java']",0
+15,Software Developer,"['Excel', 'Deep Learning', 'Data Analysis']",0
+16,Data Analyst,"['Data Analysis', 'Excel', 'Deep Learning']",2
+17,Machine Learning Engineer,"['Python', 'Machine Learning', 'Excel']",4
+18,Data Scientist,"['SQL', 'Python', 'Machine Learning']",5
+19,Data Scientist,"['Python', 'Deep Learning', 'Java']",1
+20,AI Engineer,"['SQL', 'Deep Learning', 'Data Analysis']",1
+21,Machine Learning Engineer,"['Data Analysis', 'Excel', 'Deep Learning']",4
+22,Software Developer,"['Python', 'Deep Learning', 'Machine Learning']",1
+23,Software Developer,"['Python', 'Excel', 'Deep Learning']",2
+24,AI Engineer,"['Excel', 'SQL', 'Deep Learning']",4
+25,AI Engineer,"['SQL', 'Data Analysis', 'Machine Learning']",4
+26,Python Developer,"['Data Analysis', 'SQL', 'Python']",2
+27,Data Scientist,"['Excel', 'Java', 'SQL']",4
+28,Data Scientist,"['Data Analysis', 'Python', 'Machine Learning']",3
+29,Software Developer,"['Python', 'Deep Learning', 'Machine Learning']",2
+30,Data Analyst,"['Deep Learning', 'Machine Learning', 'Data Analysis']",2
+31,Machine Learning Engineer,"['Python', 'Deep Learning', 'SQL']",5
+32,AI Engineer,"['Machine Learning', 'Deep Learning', 'SQL']",4
+33,Data Scientist,"['Machine Learning', 'Java', 'Excel']",5
+34,Machine Learning Engineer,"['Python', 'SQL', 'Deep Learning']",3
+35,Python Developer,"['SQL', 'Python', 'Data Analysis']",4
+36,AI Engineer,"['Java', 'SQL', 'Excel']",2
+37,Python Developer,"['SQL', 'Python', 'Data Analysis']",1
+38,Software Developer,"['SQL', 'Excel', 'Data Analysis']",0
+39,AI Engineer,"['Deep Learning', 'Python', 'Machine Learning']",3
+40,Software Developer,"['SQL', 'Java', 'Python']",3
+41,Machine Learning Engineer,"['Excel', 'Data Analysis', 'Machine Learning']",2
+42,Data Analyst,"['Python', 'Java', 'Deep Learning']",4
+43,Software Developer,"['Machine Learning', 'Data Analysis', 'Excel']",5
+44,Data Scientist,"['Deep Learning', 'Machine Learning', 'Excel']",0
+45,Data Analyst,"['Data Analysis', 'Machine Learning', 'Excel']",4
+46,Data Analyst,"['Deep Learning', 'Excel', 'Python']",1
+47,Data Scientist,"['SQL', 'Deep Learning', 'Java']",4
+48,AI Engineer,"['Excel', 'Java', 'Deep Learning']",2
+49,Data Scientist,"['Data Analysis', 'Machine Learning', 'SQL']",0
+50,AI Engineer,"['SQL', 'Excel', 'Data Analysis']",2
+51,Software Developer,"['Python', 'Data Analysis', 'Java']",0
+52,Machine Learning Engineer,"['SQL', 'Deep Learning', 'Python']",0
+53,Machine Learning Engineer,"['Deep Learning', 'Data Analysis', 'Python']",5
+54,Python Developer,"['Java', 'Deep Learning', 'Excel']",3
+55,AI Engineer,"['Java', 'Deep Learning', 'Python']",3
+56,Software Developer,"['Excel', 'Machine Learning', 'Data Analysis']",4
+57,AI Engineer,"['Java', 'Machine Learning', 'Python']",3
+58,Python Developer,"['Deep Learning', 'Data Analysis', 'Python']",4
+59,Data Scientist,"['Machine Learning', 'Python', 'Deep Learning']",5
+60,AI Engineer,"['SQL', 'Java', 'Excel']",4
