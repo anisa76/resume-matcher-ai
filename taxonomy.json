@@ -1,0 +1,238 @@
+{
+    "Python": [
+        "python",
+        "py"
+    ],
+    "JavaScript": [
+        "javascript",
+        "js",
+        "ecmascript"
+    ],
+    "TypeScript": [
+        "typescript",
+        "ts"
+    ],
+    "C++": [
+        "c++",
+        "cpp"
+    ],
+    "C#": [
+        "c#",
+        "csharp"
+    ],
+    "Java": [
+        "java"
+    ],
+    "Go": [
+        "golang"
+    ],
+    "Rust": [
+        "rust"
+    ],
+    "PHP": [
+        "php"
+    ],
+    "Ruby": [
+        "ruby"
+    ],
+    "Swift": [
+        "swift"
+    ],
+    "Kotlin": [
+        "kotlin"
+    ],
+    "R": [
+        "r language"
+    ],
+    "SQL": [
+        "sql",
+        "structured query language"
+    ],
+    "HTML": [
+        "html"
+    ],
+    "CSS": [
+        "css"
+    ],
+    "React": [
+        "react",
+        "reactjs"
+    ],
+    "Angular": [
+        "angular",
+        "angularjs"
+    ],
+    "Vue.js": [
+        "vue",
+        "vuejs"
+    ],
+    "Node.js": [
+        "node.js",
+        "nodejs"
+    ],
+    "Express.js": [
+        "express",
+        "expressjs"
+    ],
+    "Django": [
+        "django"
+    ],
+    "Flask": [
+        "flask"
+    ],
+    "FastAPI": [
+        "fastapi"
+    ],
+    "Spring Boot": [
+        "spring boot"
+    ],
+    ".NET": [
+        ".net",
+        "dotnet"
+    ],
+    "Machine Learning": [
+        "machine learning",
+        "ml"
+    ],
+    "Deep Learning": [
+        "deep learning",
+        "dl"
+    ],
+    "Natural Language Processing": [
+        "natural language processing",
+        "nlp"
+    ],
+    "Computer Vision": [
+        "computer vision",
+        "cv"
+    ],
+    "Generative AI": [
+        "generative ai",
+        "genai"
+    ],
+    "Data Science": [
+        "data science"
+    ],
+    "Data Analysis": [
+        "data analysis"
+    ],
+    "Data Engineering": [
+        "data engineering"
+    ],
+    "TensorFlow": [
+        "tensorflow",
+        "tf"
+    ],
+    "PyTorch": [
+        "pytorch"
+    ],
+    "Scikit-learn": [
+        "scikit-learn",
+        "sklearn"
+    ],
+    "Pandas": [
+        "pandas"
+    ],
+    "NumPy": [
+        "numpy"
+    ],
+    "Matplotlib": [
+        "matplotlib"
+    ],
+    "Seaborn": [
+        "seaborn"
+    ],
+    "Power BI": [
+        "power bi",
+        "powerbi"
+    ],
+    "Tableau": [
+        "tableau"
+    ],
+    "Excel": [
+        "excel",
+        "microsoft excel"
+    ],
+    "Apache Spark": [
+        "apache spark",
+        "pyspark"
+    ],
+    "Hadoop": [
+        "hadoop"
+    ],
+    "Airflow": [
+        "airflow",
+        "apache airflow"
+    ],
+    "AWS": [
+        "aws",
+        "amazon web services"
+    ],
+    "Azure": [
+        "azure",
+        "microsoft azure"
+    ],
+    "Google Cloud": [
+        "gcp",
+        "google cloud platform"
+    ],
+    "Docker": [
+        "docker"
+    ],
+    "Kubernetes": [
+        "kubernetes",
+        "k8s"
+    ],
+    "Jenkins": [
+        "jenkins"
+    ],
+    "Git": [
+        "git"
+    ],
+    "GitHub": [
+        "github"
+    ],
+    "GitLab": [
+        "gitlab"
+    ],
+    "Linux": [
+        "linux"
+    ],
+    "Windows": [
+        "windows"
+    ],
+    "PostgreSQL": [
+        "postgresql",
+        "postgres"
+    ],
+    "MySQL": [
+        "mysql"
+    ],
+    "MongoDB": [
+        "mongodb"
+    ],
+    "Redis": [
+        "redis"
+    ],
+    "SQLite": [
+        "sqlite"
+    ],
+    "GraphQL": [
+        "graphql"
+    ],
+    "REST API": [
+        "rest api",
+        "restful api"
+    ],
+    "Figma": [
+        "figma"
+    ],
+    "UI Design": [
+        "ui design",
+        "user interface design"
+    ],
+    "UX Design": [
+        "ux design",
+        "user experience design"
+    ]
+}
